@@ -1,0 +1,1 @@
+# Succulent Care Guide - Draft
